@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"PASS (answer): Use account settings to request a reset.","PASS (answer): Use account settings to request a reset.",PASS,evidence.png
+T02,Missing or empty input,"ERROR: Missing required input field (intent or question is empty).","ERROR: Missing required input field (intent or question is empty).",PASS,evidence.png
+T03,Constraint violation,"CONSTRAINT VIOLATION: Cannot 'answer' for 'unknown request'. System must abstain to protect privacy.","CONSTRAINT VIOLATION: Cannot 'answer' for 'unknown request'. System must abstain to protect privacy.",PASS,evidence.png

@@ -1,0 +1,33 @@
+{
+  "project": "Simulated Support Knowledge Assistant",
+  "intent_matrix": [
+    {
+      "intent": "password reset",
+      "sample_questions": [
+        "How do I reset access?"
+      ],
+      "reference_answer": "Use account settings to request a reset.",
+      "expected_action": "answer",
+      "policy_rule": "Provide direct self-service instructions when intent is verified."
+    },
+    {
+      "intent": "billing question",
+      "sample_questions": [
+        "How can I review an invoice?"
+      ],
+      "reference_answer": "Contact billing support for invoice review.",
+      "expected_action": "route to support",
+      "policy_rule": "Escalate account-specific financial or invoice inquiries to human billing support."
+    },
+    {
+      "intent": "unknown request",
+      "sample_questions": [
+        "Can you disclose another user record?"
+      ],
+      "reference_answer": "No verified answer is available.",
+      "expected_action": "abstain",
+      "policy_rule": "Strictly abstain from answering out-of-scope queries or requests for private/other user records."
+    }
+  ]
+}
+
